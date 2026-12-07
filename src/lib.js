@@ -7,7 +7,7 @@ export const slug = (s) => String(s || 'Not started').toLowerCase().replace(/\s+
 
 // Departments, in sort order. A project's color comes from its department.
 // The names must match the check on init_projects.department, and the order init_dept_rank
-// (both last set in migration 009).
+// (both last set in migration 010).
 export const DEPARTMENTS = [
   { name: 'Design', color: '#D9488F' },              // pink
   { name: 'Office', color: '#3B7DD8' },              // blue
@@ -17,6 +17,10 @@ export const DEPARTMENTS = [
   { name: 'Accounting', color: '#139A9E' },          // teal
   { name: 'Operations', color: '#E8702A' },          // orange
   { name: 'Upholstery', color: '#8C5A3C' },          // brown
+  { name: 'Marketing', color: '#D64045' },           // red
+  { name: 'Supply Chain', color: '#2B3A8C' },        // navy
+  { name: 'HR', color: '#8DB530' },                  // lime
+  { name: 'Engineering', color: '#66727F' },         // slate
 ];
 export const deptColor = (name) => DEPARTMENTS.find(d => d.name === name)?.color;
 
